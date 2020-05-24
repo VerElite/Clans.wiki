@@ -1,0 +1,1 @@
+__Here is the list of the commands with permissions__
