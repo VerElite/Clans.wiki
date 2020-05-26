@@ -2,5 +2,5 @@
 
 ## Available Perks
 
-| __Perk__ | __Description__ |
+| __Perk__ | __Permission__ | __Description__ |
 |-----------------|-----------------|-----------------|
