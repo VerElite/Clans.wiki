@@ -2,7 +2,5 @@
 
 ## Available Perks
 
-| __Perk__ | __Description__ |
+| __Command__ | __Permission__ | __Description__ |
 |-----------------|-----------------|-----------------|
-| ```Members``` | Allows you to have how many slots member for clan. |
-| ```Damage-Increase```        | You have to|
