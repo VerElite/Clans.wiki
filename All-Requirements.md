@@ -83,4 +83,9 @@ You can register the perk,
 __Step 3.__
 Now your perk is available, and before that, go to settings.yml, and find path `clans.perks` and add your new perk, watch full in settings.yml
 
-_-Step 4.__ You are good to go.
+_-Step 4.__
+Make sure your custom perks is working, what you have to do.. you have to check if the clan has the perk..
+you make it on your own method.
+like this.
+
+![Tutorial Perk](https://i.imgur.com/bXLeAcs.jpg)
