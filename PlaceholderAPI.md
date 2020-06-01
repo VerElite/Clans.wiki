@@ -25,6 +25,21 @@ You need to use this code/method
 
 ![Load Pack](https://i.imgur.com/d3luCV9.png)
 
+__Step 5.__
+Now use Make your own code/method, here an example.
+
+![Method 2](https://i.imgur.com/jKDR5tC.png)
+
+__Step 6.
+Now you can add the placeholder to your onEnable() to register it.
+
+![Add Placeholder](https://i.imgur.com/Y8jMDzT.png)
+
+__Step 7.
+Now add `PlaceholderAPI.getInstance().formatMessage(object, Message)` in your code.
+
+![Format Message](https://i.imgur.com/to9VeBx.png)
+
 ```java
 
    
