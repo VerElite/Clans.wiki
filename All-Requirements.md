@@ -35,3 +35,30 @@ __Requirement's API__
 There is 2 types of requirements currently available.
 
 `PerkRequirement` and `Requirement`(this is global)
+
+__Step 1.__
+
+Create a class, and extends Requirement, if you are using kind of number requirement, use ProgressiveRequirement.
+
+![Test Requirement](https://i.imgur.com/aTSBbFV.png)
+
+make sure your clone() is not returning to null, and create a clone method, return as new YourRequirementClass(this)
+
+example:
+
+![Test Requirement 2](https://i.imgur.com/JXKkkYa.png)
+
+
+__Step 2.__
+Now you can choose of your requirement's type, or you can simply put both. depend on you.
+
+![Add Requirement](https://i.imgur.com/lNPNtjH.png)
+
+You saw the "test" that's gonna be your requirement's name. and the value is depending on your own value, string, integer, double. more example is in settings.yml/perks.yml
+
+__Step 3.__
+Now you can put your requirement's name in which type of requirement u add.
+
+_-Step 4.__
+Make sure things are working properly.
+
