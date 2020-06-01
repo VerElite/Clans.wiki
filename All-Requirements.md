@@ -26,3 +26,12 @@ Note: All requirements can have a custom one, which you have to understand it, b
 | __PerkRequirement__ | __Description__ |
 |-----------------|-----------------|
 | ```classclan```        | Own clans class type   |
+
+## API's of Requirement & Perk
+
+All of all requirement has a same api's use.  but for perk has kind of most same ip's
+
+__Requirement's API__
+There is 2 types of requirements currently available.
+
+`PerkRequirement` and `Requirement`(this is global)
