@@ -13,7 +13,7 @@ and name it what ever you like.
 __Step 2.__
 You need to implements PlaceholderPack
 
-![PlaceholderPack](https://i.imgur.com/RA7adPQ.png)
+![PlaceholderPack](https://i.imgur.com/gK0vfDr.png)
 
 __Step 3.__
 You need to implements the method.
