@@ -50,7 +50,7 @@ example:
 
 
 __Step 2.__
-Now you can choose of your requirement's type, or you can simply put both. depend on you.
+Now you can register the requirement and choose of your requirement's type, or you can simply put both. depend on you.
 
 ![Add Requirement](https://i.imgur.com/lNPNtjH.png)
 
@@ -62,3 +62,25 @@ Now you can put your requirement's name in which type of requirement u add.
 _-Step 4.__
 Make sure things are working properly.
 
+Any missed understand, you can watch the code's in my requirement's class.
+
+
+
+__Perk's API__
+
+perk's has only 1 type,
+
+__Step 1.__
+Create a class, and extends as Perk, implement method and fully review this how it's works.
+
+![Test Perk](https://i.imgur.com/1joKEMM.png)
+
+__Step 2.__
+You can register the perk,
+
+![Deadly Perk](https://i.imgur.com/KEAXNoC.png)
+
+__Step 3.__
+Now your perk is available, and before that, go to settings.yml, and find path `clans.perks` and add your new perk, watch full in settings.yml
+
+_-Step 4.__ You are good to go.
