@@ -10,6 +10,10 @@ Here is the information of Clans
 
 Hey don't worry, all instruction is available in each of config files.
 
+### What about new updates, like new income update settings..?
+
+it's fine.. i used custom config file, which is will automatically added in your config and add some comments there.
+
 ## Installation
 
 1. Read the all the information before download it.
