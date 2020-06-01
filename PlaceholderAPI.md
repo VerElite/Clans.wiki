@@ -37,11 +37,9 @@ Now you can add the placeholder to your onEnable() to register it.
 
 __Step 7.
 Now add `PlaceholderAPI.getInstance().formatMessage(object, Message)` in your code.
+Note: The replacement is an object. make sure you know what your doing. if there's an error, the reason is in your Custom Pack.
 
 ![Format Message](https://i.imgur.com/to9VeBx.png)
 
-```java
-
-   
-
-```
+__Step 8.__
+You actually good to go.
