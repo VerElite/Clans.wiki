@@ -15,3 +15,4 @@
 | ```/clan demote```     | |
 | ```/clan owner```     | |
 | ```/clan``` Admin commands        | clans.commands.admin  | The admin clans comands, there would be only 1 permission for all admin commands|
+| ```/clan reload```     | |
