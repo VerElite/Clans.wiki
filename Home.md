@@ -6,6 +6,10 @@ Here is the information of Clans
 
 `clans` refers to something you called united, create your clan by gathering your friends,members,players to make a clan.
 
+### I don't know how to use it.. tell me how.
+
+Hey don't worry, all instruction is available in each of config files.
+
 ## Installation
 
 1. Read the all the information before download it.
