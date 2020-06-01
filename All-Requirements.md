@@ -1,4 +1,4 @@
-### Requirements & Perk Requirements
+### All Requirements can be found here
 
 ## Default Requirements
 | __Requirement__ | __Description__ |
