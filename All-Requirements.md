@@ -1,5 +1,7 @@
 ### All Requirements can be found here
 
+Note: All requirements can have a custom one, which you have to understand it, but only bank requirement is not supported since it's gonna be have a lot of issues.
+
 ## Default Requirements
  
   which can be used at create-requirements at the moment.
