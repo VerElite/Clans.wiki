@@ -13,12 +13,17 @@ and name it what ever you like.
 __Step 2.__
 You need to implements PlaceholderPack
 
-![PlaceholderPack](https://i.imgur.com/gK0vfDr.png)
+![PlaceholderPack](https://i.imgur.com/RA7adPQ.png)
 
 __Step 3.__
 You need to implements the method.
 
-![Implement Method](blob:https://imgur.com/3c5124ed-f2ee-4b0a-8a22-a1743f3ebef3)
+![Implement Method](https://i.imgur.com/gK0vfDr.png)
+
+__Step 4.__
+You need to use this code/method
+
+![Load Pack](https://i.imgur.com/d3luCV9.png)
 
 ```java
 
