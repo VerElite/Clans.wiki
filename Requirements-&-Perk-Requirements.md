@@ -1,13 +1,18 @@
 ### Requirements & Perk Requirements
 
-## Available Perks
+## Default Requirements
+| __Requirement__ | __Description__ |
+|-----------------|-----------------|
+| ```economy```        | economy system.   |
+
+## Default Perks
 
 | __Perk__ | __Description__ |
 |-----------------|-----------------|
-| ```Members```        | allows you to have how many slots members you can have in a clan   |
-| ```Damage-Increase```        | the damage would be increase by percentage of value   |
+| ```members```        | allows you to have how many slots members you can have in a clan   |
+| ```damage-increase```        | the damage would be increase by percentage of value   |
 
-## Perk Requirements
-| __Requirement__ | __Description__ |
+## Default Perk Requirements
+| __PerkRequirement__ | __Description__ |
 |-----------------|-----------------|
 | ```classclan```        | Own clans class type   |
